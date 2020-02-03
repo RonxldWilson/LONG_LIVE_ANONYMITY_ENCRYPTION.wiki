@@ -5,3 +5,6 @@ There have been various reports from round the world about of about mass surveil
 Some people argue that if you have nothing to hide you have nothing to fear,that you don't need the right to privacy if you have nothing to hide, but its like saying just because you don't have anything to say that you should not have the right to speech.  
 
 To protect our rights and to protect our privacy we need to pay utmost attention to our privacy its time that we move away from institution to guard our freedom to take this responsibility in our hands to safe guard our own rights.
+****************************************************************************************
+The right to express our thoughts and ideas to a person through any medium is important and becomes even more important in the countries where we have got active censorship of data and information all this needs to be stopped and we the people of this world need to take the matter into our own hands to take care that, the our data is not intercepted that it is encrypted and people who use illegal practices to get our data are pay for the information they have collected without the permission of the general public.  
+
